@@ -10,10 +10,11 @@ defineProps<{
   <div class="character-sheet">
     <header class="character-sheet__header">
       <h1 class="character-sheet__title">
-        {{ character?.name ?? "Karta postaci" }}
+        {{ character?.identity.name ?? "Karta postaci" }}
       </h1>
       <p v-if="character" class="character-sheet__subtitle">
-        {{ character.race }} {{ character.class }} · Poziom {{ character.level }}
+        {{ character.identity.race }} {{ character.identity.class }} · Poziom
+        {{ character.identity.level }}
       </p>
     </header>
 
