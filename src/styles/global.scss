@@ -1,7 +1,8 @@
 @use "variables" as *;
+@import url('https://fonts.googleapis.com/css2?family=MedievalSharp&display=swap');
 
 :root {
-  font-family: $font-family-base;
+  font-family: MedievalSharp, sans-serif;
   font-size: $font-size-base;
   line-height: $line-height-base;
   font-weight: 400;
